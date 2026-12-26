@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Krishna Kiran Cherukuri</title>
+<meta name="claude:search" content="Personal portfolio site of a software engineer, designed around railway signaling. An illustrated blue train waits at a red semaphore signal; press a button to clear it and watch it depart. Below are a career route map, three AI workflow track diagrams, skills and contact links. Yellow station-board look, with a night version.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Senior Forward Deployed Full Stack Engineer in Collierville, Tennessee. Enterprise systems, agentic AI workflows and microservices with Python, Java, Spring Boot and MCP.">
+<meta name="theme-color" content="#ffc914" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1a38" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Krishna Kiran Cherukuri">
+<meta property="og:description" content="Senior Forward Deployed Full Stack Engineer. Enterprise systems, agentic AI workflows and microservices.">
+<meta property="og:url" content="https://kkcherukuri.github.io/">
+<meta property="og:image" content="https://kkcherukuri.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffc914'/%3E%3Cpath d='M22 5v23' stroke='%2315171c' stroke-width='3'/%3E%3Cpath d='M22 9H5v7h17z' fill='%23d6241a'/%3E%3Cpath d='M8 9h3v7H8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Big+Shoulders+Display:wght@800&display=swap">
+<style>
+:root{
+  color-scheme:light dark;
+  --sky:light-dark(#ffc914,#0d1a38);
+  --onsky:light-dark(#15171c,#ffd23f);
+  --onsky2:light-dark(#15171c,#dfe6f7);
+  --sun:light-dark(#ffe588,#dbe4f5);
+  --cloud:light-dark(#ffdb63,#1a2b55);
+  --far:light-dark(#f8ae17,#16264d);
+  --mid:light-dark(#ec8f1c,#1b3062);
+  --near:light-dark(#cf6a1d,#0b1630);
+  --window:light-dark(#dcebfa,#ffd97a);
+  --page:light-dark(#ffffff,#10131a);
+  --ink:light-dark(#15171c,#edf0f6);
+  --soft:light-dark(#4a4f5a,#aab2c2);
+  --rule:light-dark(#d4d7dd,#2d3442);
+  --line:light-dark(#1746a0,#5f8ff0);
+  --red:light-dark(#d6241a,#ff6257);
+  --blue:light-dark(#1746a0,#132f6b);
+  --gear:light-dark(#15171c,#93a0ba);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.55 Barlow,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,.year,.big{font-family:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;font-weight:800;line-height:.98;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,68px)}
+h3{font-size:clamp(26px,2.6vw,32px);line-height:1.05}
+p{margin:0;max-width:64ch}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,20px)}
+
+/* Hero */
+header{background:var(--sky);color:var(--onsky);display:flex;flex-direction:column;overflow:hidden}
+nav{padding:10px max(5vw,20px) 0}
+nav .wrap{display:flex;align-items:center;gap:clamp(14px,3vw,32px);width:100%}
+nav a{font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}
+nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
+nav .mark{margin-right:auto;font:800 28px/1 "Big Shoulders Display","Arial Narrow",sans-serif}
+.intro{padding:clamp(20px,3.4vw,44px) max(5vw,20px) 0;position:relative;z-index:1}
+.intro .wrap{width:100%}
+h1{font-size:clamp(58px,9.9vw,142px);line-height:.88}
+.lede{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px 48px;align-items:end;margin-top:clamp(18px,2vw,28px);color:var(--onsky2)}
+.lede p{font-size:clamp(18px,1.6vw,21px);line-height:1.42;max-width:56ch}
+.lede strong{display:block;font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.lede .acts{flex-wrap:nowrap}
+.btn{font:600 17px/1 Barlow,sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:4px;border:2px solid var(--onsky);background:transparent;color:var(--onsky);text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.full{background:var(--onsky);color:var(--sky)}
+.btn:hover{text-decoration:underline;text-decoration-thickness:2px}
+.scene{display:block;width:100%;height:clamp(290px,33vw,500px);margin-top:clamp(-40px,-2vw,-10px)}
+.arm{transform-box:view-box;transform-origin:1041px 190px;transition:transform .7s cubic-bezier(.3,1.5,.5,1)}
+.clear .arm{transform:rotate(45deg)}
+
+/* Signal box strip */
+.box{position:relative;margin-top:-1px;background:#15171c;color:#fff;padding:26px max(5vw,20px) 30px}
+.box .wrap{display:grid;grid-template-columns:210px minmax(0,1fr) minmax(0,1.05fr);gap:22px 40px;align-items:center}
+.box button{background:#d6241a;color:#fff;border:0;min-height:56px;width:100%;padding:0 10px;font-size:18px}
+.box button:hover{background:#b91c13}
+.box button:disabled{background:#3a3f4a;color:#c9ced8;cursor:default;text-decoration:none}
+.box ol{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0;padding:0;font-size:15px;line-height:1.25}
+.box li{border-top:6px solid #4a505d;padding-top:9px;color:#b9c0cd;transition:border-color .25s,color .25s}
+.box li.on{border-color:#ffc914;color:#fff}
+.box li.go{border-color:#3fca6b;color:#fff}
+.box p{font-size:17px;line-height:1.5;color:#e3e6ec}
+
+/* Career route */
+.route{list-style:none;margin:clamp(32px,4vw,56px) 0 0;padding:0;position:relative}
+.route>svg{position:absolute;inset:0;width:76px;height:100%;pointer-events:none}
+.stop{position:relative;padding:0 0 clamp(40px,4.4vw,60px) 92px}
+.stop>div{display:grid;grid-template-columns:230px minmax(0,1fr) minmax(0,1.35fr);gap:8px 40px;align-items:start}
+.stop:last-child{padding-bottom:0}
+.dot{position:absolute;top:2px;left:4px;width:28px;height:28px;border-radius:50%;background:var(--page);border:6px solid var(--line);z-index:1}
+.study .dot{left:44px;border-color:var(--red)}
+.now .dot{background:#ffc914}
+.year{font-size:28px;line-height:1.05}
+.stop .where{color:var(--soft);margin-top:6px}
+.stop .org{font-weight:600;margin-top:6px}
+
+/* Workflows */
+.flows{background:var(--blue);color:#fff}
+.flows .lead{margin-top:16px;font-size:19px;color:#dbe6fb}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 44px;margin-top:clamp(32px,4vw,56px)}
+.three article{display:flex;flex-direction:column}
+.three svg{display:block;width:100%;height:auto;max-width:420px;margin-bottom:22px}
+.three p{margin-top:12px;color:#e6edfc}
+.three .kit{margin-top:auto;padding-top:16px;font-weight:600;color:#ffd23f}
+
+/* Skills */
+.skills dl{margin:clamp(28px,3.4vw,48px) 0 0;border-top:4px solid var(--ink)}
+.skills dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:6px 40px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.skills dl>div:last-child{border-bottom:4px solid var(--ink)}
+.skills dt{font:800 clamp(25px,2.4vw,31px)/1.05 "Big Shoulders Display","Arial Narrow",sans-serif}
+.skills dd{margin:0;font-size:18px;line-height:1.6;display:flex;flex-wrap:wrap;gap:2px 22px}
+
+/* Contact */
+.contact{background:var(--sky);color:var(--onsky)}
+.contact .mail{display:inline-block;margin-top:22px;font-size:clamp(33px,7.4vw,96px);line-height:1;overflow-wrap:anywhere;text-decoration-thickness:4px;text-underline-offset:.12em}
+.contact .acts{margin-top:30px}
+.contact p{margin-top:18px;font-size:19px;color:var(--onsky2)}
+footer{background:#15171c;color:#c6ccd8;padding:26px max(5vw,20px);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between}
+
+@media(max-width:980px){
+  .box .wrap{grid-template-columns:210px minmax(0,1fr)}
+  .box p{grid-column:1/-1}
+  .stop>div{grid-template-columns:minmax(0,1fr)}
+  .stop .what{margin-top:4px}
+  .three{grid-template-columns:minmax(0,1fr)}
+  .three article{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);column-gap:36px;align-content:start}
+  .three svg{grid-row:1/4;margin:0}
+  .three .kit{margin-top:0}
+}
+@media(max-width:700px){
+  nav .mark{display:none}
+  h1{font-size:clamp(50px,17vw,110px)}
+  nav .wrap{justify-content:space-between}
+  .lede{grid-template-columns:minmax(0,1fr)}
+  .box .wrap{display:flex;flex-direction:column;align-items:stretch}
+  .box ol{gap:8px;font-size:14px}
+  .stop{padding-left:84px}
+  .three article{display:flex}
+  .three svg{margin-bottom:18px}
+  .skills dl>div{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.arm,.box li{transition:none}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <nav aria-label="Sections"><div class="wrap">
+    <a class="mark" href="#top" aria-label="Top of page">KKC</a>
+    <a href="#career">Career</a><a href="#workflows">Workflows</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </div></nav>
+
+  <div class="intro"><div class="wrap">
+    <h1>Krishna Kiran Cherukuri</h1>
+    <div class="lede">
+      <p><strong>Senior Forward Deployed Full Stack Engineer at FedEx Services.</strong> I embed with engineering and product teams to design, build and deploy high-availability enterprise systems, agentic AI workflows and microservices.</p>
+      <div class="acts"><a class="btn full" href="mailto:kkcherukuri9@gmail.com">Email me</a><a class="btn" href="#workflows">See the AI work</a></div>
+    </div>
+  </div></div>
+
+  <svg class="scene" id="scene" viewBox="0 0 1600 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A blue train waiting at a red semaphore signal, with hills, palm trees and a twin-arch bridge behind it">
+    <defs>
+      <clipPath id="body"><path d="M600 440V346Q600 332 614 332H858Q882 332 892 350L926 398Q932 408 932 420V440Z"/></clipPath>
+      <symbol id="coach" viewBox="0 0 302 150" width="302" height="150" overflow="visible">
+        <path d="M6 22Q8 10 22 10H280Q294 10 296 22Z" fill="#c9d3e2"/>
+        <rect x="1" y="20" width="300" height="102" rx="5" fill="#1746a0"/>
+        <rect x="1" y="92" width="300" height="30" fill="#103478"/>
+        <rect x="1" y="82" width="300" height="7" fill="#fff"/>
+        <g fill="var(--window)"><rect x="48" y="38" width="28" height="30" rx="3"/><rect x="84" y="38" width="28" height="30" rx="3"/><rect x="120" y="38" width="28" height="30" rx="3"/><rect x="156" y="38" width="28" height="30" rx="3"/><rect x="192" y="38" width="28" height="30" rx="3"/><rect x="228" y="38" width="28" height="30" rx="3"/><rect x="16" y="36" width="14" height="22" rx="2"/><rect x="274" y="36" width="14" height="22" rx="2"/></g>
+        <g fill="none" stroke="#0c2a63" stroke-width="2"><rect x="11" y="29" width="24" height="90"/><rect x="269" y="29" width="24" height="90"/></g>
+        <rect x="8" y="122" width="286" height="8" fill="#15171c"/>
+        <rect x="26" y="130" width="70" height="8" fill="#2b2f38"/><rect x="206" y="130" width="70" height="8" fill="#2b2f38"/>
+        <g fill="#15171c" stroke="#8b93a3" stroke-width="3"><circle cx="42" cy="138" r="11"/><circle cx="80" cy="138" r="11"/><circle cx="222" cy="138" r="11"/><circle cx="260" cy="138" r="11"/></g>
+        <rect x="300" y="112" width="12" height="7" fill="#2b2f38"/>
+      </symbol>
+    </defs>
+
+    <circle cx="600" cy="262" r="150" fill="var(--sun)"/>
+    <g fill="var(--cloud)"><rect x="90" y="150" width="250" height="18" rx="9"/><rect x="170" y="176" width="230" height="14" rx="7"/><rect x="1180" y="120" width="270" height="18" rx="9"/><rect x="1120" y="146" width="190" height="14" rx="7"/><rect x="690" y="196" width="170" height="13" rx="6"/></g>
+    <path d="M0 372C120 300 210 306 330 344C440 262 560 258 690 336C800 286 900 292 1010 350C1140 306 1240 322 1340 360C1440 332 1530 334 1600 350V560H0Z" fill="var(--far)"/>
+    <g fill="none" stroke="var(--near)" stroke-width="7">
+      <path d="M1150 424H1600"/><path d="M1180 424Q1275 262 1370 424Q1465 262 1560 424"/>
+      <path stroke-width="3" d="M1212 424V378M1244 424V351M1275 424V343M1306 424V351M1338 424V378M1402 424V378M1434 424V351M1465 424V343M1496 424V351M1528 424V378"/>
+      <path stroke-width="12" d="M1180 424V500M1370 424V500M1560 424V500"/>
+    </g>
+    <path d="M0 420C150 372 300 384 440 414C600 376 760 384 900 420C1010 398 1100 410 1190 446C1330 462 1470 452 1600 460V560H0Z" fill="var(--mid)"/>
+    <g fill="none" stroke="var(--near)" stroke-linecap="round">
+      <path stroke-width="11" d="M176 470Q170 340 206 240"/><path stroke-width="9" d="M300 470Q312 380 288 296"/>
+      <path stroke-width="8" d="M206 240Q166 204 118 238M206 240Q180 186 136 180M206 240Q216 184 262 176M206 240Q248 210 288 244M206 240Q240 250 252 292M206 240Q166 246 152 288"/>
+      <path stroke-width="7" d="M288 296Q256 268 220 292M288 296Q268 254 236 248M288 296Q300 252 334 248M288 296Q322 272 352 298M288 296Q314 306 322 336M288 296Q260 302 250 332"/>
+    </g>
+    <path d="M0 452C200 436 420 448 640 456C900 446 1120 454 1300 468C1420 474 1520 470 1600 474V560H0Z" fill="var(--near)"/>
+
+    <rect y="484" width="1600" height="76" fill="#15171c"/>
+    <path d="M0 484H1600" stroke="#5a606d" stroke-width="16" stroke-dasharray="22 16"/>
+    <path d="M0 473H1600" stroke="#aeb6c4" stroke-width="6"/><path d="M0 478H1600" stroke="#6b7280" stroke-width="4"/>
+
+    <g id="train">
+      <use href="#coach" x="-338" y="321"/><use href="#coach" x="-26" y="321"/><use href="#coach" x="286" y="321"/>
+      <path d="M640 333V322H820V333Z" fill="#8f9cb2"/><path d="M668 322V315H712V322ZM746 322V315H790V322Z" fill="#5d687c"/>
+      <g clip-path="url(#body)">
+        <rect x="596" y="328" width="340" height="116" fill="#1f58c4"/>
+        <rect x="596" y="412" width="340" height="32" fill="#123c8b"/>
+        <rect x="596" y="396" width="340" height="12" fill="#ffc914"/>
+        <path d="M596 332H880" stroke="#6f9bf0" stroke-width="7"/>
+      </g>
+      <g stroke="#123c8b" stroke-width="4"><path d="M622 350V384M634 350V384M646 350V384M658 350V384M670 350V384M682 350V384"/></g>
+      <text x="704" y="383" font-family="'Big Shoulders Display','Arial Narrow',sans-serif" font-weight="800" font-size="44" fill="#fff">KKC</text>
+      <rect x="806" y="346" width="40" height="34" rx="4" fill="var(--window)"/><path d="M806 380L846 346V350L812 380Z" fill="#fff" opacity=".6"/>
+      <path d="M862 346H880Q884 346 887 351L908 382H862Z" fill="var(--window)"/>
+      <rect x="604" y="440" width="326" height="10" fill="#15171c"/><path d="M906 450H936L930 466H912Z" fill="#d6241a"/>
+      <rect x="640" y="449" width="110" height="9" fill="#2b2f38"/><rect x="790" y="449" width="110" height="9" fill="#2b2f38"/>
+      <g fill="#15171c" stroke="#8b93a3" stroke-width="3"><circle cx="656" cy="458" r="12"/><circle cx="695" cy="458" r="12"/><circle cx="734" cy="458" r="12"/><circle cx="806" cy="458" r="12"/><circle cx="845" cy="458" r="12"/><circle cx="884" cy="458" r="12"/></g>
+      <circle cx="922" cy="418" r="7" fill="#fff6cf" stroke="#15171c" stroke-width="2"/>
+    </g>
+
+    <g>
+      <path d="M1060 200V470M1074 200V470M1060 232H1074M1060 256H1074M1060 280H1074M1060 304H1074M1060 328H1074M1060 352H1074M1060 376H1074M1060 400H1074M1060 424H1074M1060 448H1074" stroke="var(--gear)" stroke-width="3" fill="none"/>
+      <rect x="1034" y="146" width="14" height="326" fill="#fff"/><rect x="1043" y="146" width="5" height="326" fill="#c4cbd8"/>
+      <rect x="1034" y="410" width="14" height="62" fill="#15171c"/><path d="M1030 146H1052L1041 116Z" fill="#d6241a"/><circle cx="1041" cy="114" r="6" fill="#d6241a"/>
+      <rect x="1014" y="466" width="70" height="12" fill="#5a606d"/>
+      <circle cx="1064" cy="190" r="11" fill="#fff6cf"/>
+      <g class="arm">
+        <rect x="902" y="173" width="140" height="34" rx="2" fill="#d6241a"/><rect x="902" y="198" width="140" height="9" fill="#a81810"/><rect x="920" y="173" width="17" height="34" fill="#fff"/>
+        <path d="M1036 176L1058 160L1080 192L1064 206L1036 204Z" fill="var(--gear)"/>
+        <circle cx="1064" cy="190" r="8" fill="#ff3b2e"/><circle cx="1057.3" cy="173.7" r="8" fill="#2fd06a"/>
+        <circle cx="1041" cy="190" r="6" fill="#fff" stroke="#15171c" stroke-width="3"/>
+      </g>
+    </g>
+  </svg>
+</header>
+
+<section class="box" aria-label="Signal control"><div class="wrap">
+  <button class="btn" id="lever" type="button">Clear the signal</button>
+  <ol id="steps"><li>Route requested</li><li>Points locked</li><li>Line ahead clear</li><li>Signal clear</li></ol>
+  <p id="say" aria-live="polite">My first engineering job was a state-machine processor for railway signaling. My AI agents follow the same rule: stopped by default, moving only when the route is proven safe.</p>
+</div></section>
+
+<main>
+<section class="band" id="career"><div class="wrap">
+  <h2>Career</h2>
+  <ol class="route" id="route">
+    <li class="stop now"><span class="dot"></span><div>
+      <div class="year">Sep 2024 to now</div>
+      <div><h3>Senior Forward Deployed Full Stack Engineer</h3><p class="org">FedEx Services</p><p class="where">Collierville, Tennessee</p></div>
+      <p class="what">Embedded with cross-functional engineering and product teams to design, build and integrate complex enterprise systems, agentic AI workflows and microservices using Python, Java, Spring Boot and MCP. I deploy and manage cloud infrastructure across GCP and PCF, and work closely with stakeholders and client teams on customized, high-availability solutions for mission-critical applications.</p>
+    </div></li>
+    <li class="stop"><span class="dot"></span><div>
+      <div class="year">Jan 2015 to Sep 2024</div>
+      <div><h3>Senior Full Stack Engineer</h3><p class="org">FedEx Services</p><p class="where">Dallas, Colorado Springs, Collierville</p></div>
+      <p class="what">Led the move of enterprise CRM systems to microservices with Java, Spring Boot and JavaScript. Engineered automated CI/CD with Jenkins, Docker and Cloud Foundry, set up observability with Splunk and AppDynamics, and enforced API security through Okta OAuth2. Guided distributed technical teams under SAFe Agile.</p>
+    </div></li>
+    <li class="stop study"><span class="dot"></span><div>
+      <div class="year">2013 to 2014</div>
+      <div><h3>Master of Science, Computer Engineering</h3><p class="org">The University of Memphis</p><p class="where">Memphis, Tennessee</p></div>
+    </div></li>
+    <li class="stop"><span class="dot"></span><div>
+      <div class="year">May 2011 to May 2013</div>
+      <div><h3>R&amp;D Engineer</h3><p class="org">Efftronics Systems</p><p class="where">India</p></div>
+      <p class="what">Designed and implemented a scalable state-machine processor for RISS, a real-time, discrete-event supervisory system for railway signaling. Built its web simulation front end with RAD Studio, Qt and C++.</p>
+    </div></li>
+    <li class="stop study"><span class="dot"></span><div>
+      <div class="year">2007 to 2011</div>
+      <div><h3>Bachelor of Technology, Electronics &amp; Computer Engineering</h3><p class="org">Prasad V. Potluri Siddhartha Institute of Technology</p><p class="where">India</p></div>
+    </div></li>
+  </ol>
+</div></section>
+
+<section class="band flows" id="workflows"><div class="wrap">
+  <h2>AI workflows</h2>
+  <p class="lead">Three systems for letting agents do real work safely, drawn as track diagrams.</p>
+  <div class="three">
+    <article>
+      <svg viewBox="0 0 360 200" fill="#fff" font-size="15" font-weight="600" font-family="Barlow,sans-serif" role="img" aria-label="An agent's calls split three ways: read-only tools run, risky tools ask first, unlisted networks are stopped">
+        <path fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M28 100H190M70 100L120 40H190M70 100L120 160H176"/>
+        <path d="M176 146V174" stroke="#ff6257" stroke-width="8"/>
+        <circle fill="var(--blue)" stroke="#ffd23f" stroke-width="5" cx="28" cy="100" r="11"/>
+        <circle cx="150" cy="40" r="10" fill="#3fca6b" stroke="#fff" stroke-width="3"/><circle cx="150" cy="100" r="10" fill="#ffc914" stroke="#fff" stroke-width="3"/><circle cx="150" cy="160" r="10" fill="#e8392e" stroke="#fff" stroke-width="3"/>
+        <text x="8" y="136">Agent</text><text x="204" y="45">Read-only tools run</text><text x="204" y="105">Risky tools ask first</text><text x="194" y="156">Unlisted networks</text><text x="194" y="174">are stopped</text>
+      </svg>
+      <h3>Secure MCP tool server</h3>
+      <p>A Model Context Protocol server for least-privilege, agent-safe tool access. Every tool is classified by risk, with read-only variants and deny-by-default network allowlists. Pre- and post-tool hooks, per-tool confirmation policies and audit logging shrink the prompt-injection surface when agents reach production tools.</p>
+      <p class="kit">MCP, Python, tool security, audit logging</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 360 200" fill="#fff" font-size="15" font-weight="600" font-family="Barlow,sans-serif" role="img" aria-label="A loop from scenarios to agent run to evaluator to CI report and back">
+        <rect fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" x="60" y="54" width="240" height="92" rx="40"/>
+        <path d="M172 45L186 54L172 63M188 137L174 146L188 155" fill="none" stroke="#ffd23f" stroke-width="5"/>
+        <circle fill="var(--blue)" stroke="#ffd23f" stroke-width="5" cx="110" cy="54" r="11"/><circle fill="var(--blue)" stroke="#ffd23f" stroke-width="5" cx="250" cy="54" r="11"/><circle fill="var(--blue)" stroke="#ffd23f" stroke-width="5" cx="250" cy="146" r="11"/><circle fill="var(--blue)" stroke="#ffd23f" stroke-width="5" cx="110" cy="146" r="11"/>
+        <g text-anchor="middle"><text x="110" y="30">Scenarios</text><text x="250" y="30">Agent run</text><text x="250" y="182">Evaluator</text><text x="110" y="182">CI report</text></g>
+      </svg>
+      <h3>ADK evaluation pipeline</h3>
+      <p>Repeatable, deterministic quality measurement for LLM agents. Scenario-based eval suites and CI-friendly reporting mirror the rigorous test-driven practices used for research software.</p>
+      <p class="kit">Google ADK, AgentEvaluator, pytest, LiteLLM, CI/CD</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 360 200" fill="#fff" font-size="15" font-weight="600" font-family="Barlow,sans-serif" role="img" aria-label="A coordinator routes work to three specialist agents, whose results merge into validated output">
+        <path fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M38 100H322M92 100L134 44H226L268 100M92 100L134 156H226L268 100"/>
+        <circle fill="var(--blue)" stroke="#ffd23f" stroke-width="5" cx="38" cy="100" r="13"/><circle fill="var(--blue)" stroke="#ffd23f" stroke-width="5" cx="180" cy="44" r="10"/><circle fill="var(--blue)" stroke="#ffd23f" stroke-width="5" cx="180" cy="100" r="10"/><circle fill="var(--blue)" stroke="#ffd23f" stroke-width="5" cx="180" cy="156" r="10"/><circle fill="var(--blue)" stroke="#ffd23f" stroke-width="5" cx="322" cy="100" r="13"/>
+        <text x="4" y="136">Coordinator</text><g text-anchor="middle"><text x="180" y="24">Specialist agents</text></g><g text-anchor="end"><text x="356" y="136">Validated</text><text x="356" y="154">output</text></g>
+      </svg>
+      <h3>Multi-agent A2A support workflow</h3>
+      <p>A coordinator and specialist agents that talk over HTTP. Each has scoped tools, outputs are validated against Pydantic structures, and routing and retries are built to recover from failure.</p>
+      <p class="kit">Google ADK, A2A SDK, FastAPI, Pydantic, asyncio</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="band skills" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <dl>
+    <div><dt>Agentic AI &amp; MCP</dt><dd><span>MCP server design &amp; security</span><span>Tool calling / function calling</span><span>Google ADK</span><span>Agent evaluation pipelines</span><span>Structured output (Pydantic)</span></dd></div>
+    <div><dt>Full-stack &amp; web</dt><dd><span>Java 8–21</span><span>Spring Boot</span><span>Python</span><span>R</span><span>Node.js</span><span>React</span><span>Next.js</span><span>HTML5 / CSS</span><span>C#</span><span>C / C++</span></dd></div>
+    <div><dt>APIs &amp; data systems</dt><dd><span>RESTful APIs</span><span>Event-driven microservices</span><span>PostgreSQL</span><span>Oracle</span><span>MySQL</span><span>Hibernate</span><span>OAuth2</span></dd></div>
+    <div><dt>Engineering practices &amp; DevOps</dt><dd><span>Git / GitHub</span><span>Docker</span><span>Maven</span><span>Jenkins</span><span>GitHub Actions</span><span>CloudBees</span><span>Trunk-based delivery</span><span>JUnit / Mockito</span><span>pytest</span><span>SonarQube</span><span>Spec-driven development with OpenSpec / Speckit</span></dd></div>
+    <div><dt>Cloud &amp; observability</dt><dd><span>GCP</span><span>PCF</span><span>Splunk</span><span>Dynatrace</span><span>AppDynamics</span></dd></div>
+    <div><dt>Leadership &amp; delivery</dt><dd><span>SAFe / Agile</span><span>Technical leadership &amp; mentoring</span><span>Offshore / onshore team management</span><span>Architecture &amp; design reviews</span><span>Stakeholder communication</span></dd></div>
+  </dl>
+</div></section>
+</main>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <a class="big mail" href="mailto:kkcherukuri9@gmail.com">kkcherukuri9@gmail.com</a>
+  <p>Based in Collierville, Tennessee.</p>
+  <div class="acts"><button class="btn full" id="copy" type="button">Copy email</button><a class="btn" href="https://www.linkedin.com/in/krishna-kiran-cherukuri/">LinkedIn</a><a class="btn" href="https://github.com/kkcherukuri">GitHub</a></div>
+</div></section>
+<footer><div class="wrap"><span>Krishna Kiran Cherukuri</span><a href="#top">Back to the signal</a></div></footer>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+
+  /* Career line: joins the stops, switching track between work and study */
+  const route = $('route');
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('aria-hidden', 'true');
+  const drawRoute = () => {
+    const pts = [...route.querySelectorAll('.dot')].map(d => [d.offsetLeft + 14, d.parentNode.offsetTop + d.offsetTop + 14]);
+    let d = `M${pts[0]}`;
+    for (let i = 1; i < pts.length; i++) {
+      const [x0, y0] = pts[i - 1], [x1, y1] = pts[i];
+      d += x0 === x1 ? `L${x1} ${y1}` : `L${x0} ${y1 - 74}C${x0} ${y1 - 46} ${x1} ${y1 - 56} ${x1} ${y1 - 28}L${x1} ${y1}`;
+    }
+    svg.innerHTML = `<path d="${d}" fill="none" stroke="var(--line)" stroke-width="10" stroke-linejoin="round"/>`;
+  };
+  route.prepend(svg);
+  drawRoute();
+  if ('ResizeObserver' in window) { const routeWatch = new ResizeObserver(drawRoute); routeWatch.observe(route); }
+
+  /* Signal: each check must pass before the arm lifts and the train leaves */
+  const scene = $('scene'), lever = $('lever'), train = $('train'), say = $('say');
+  const steps = [...$('steps').children];
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  const run = (from, to, ms, easing) => calm.matches || !train.animate ? wait(700)
+    : train.animate([{ transform: `translateX(${from}px)` }, { transform: `translateX(${to}px)` }], { duration: ms, easing, fill: 'forwards' }).finished;
+
+  lever.addEventListener('click', async () => {
+    lever.disabled = true;
+    lever.textContent = 'Checking the route';
+    for (const s of steps.slice(0, 3)) { s.className = 'on'; await wait(520); }
+    steps[3].className = 'go';
+    scene.classList.add('clear');
+    lever.textContent = 'Train departing';
+    await wait(800);
+    await run(0, 1960, 4200, 'cubic-bezier(.55,0,.75,.6)');
+    scene.classList.remove('clear');
+    steps.forEach(s => s.className = '');
+    lever.textContent = 'Next train arriving';
+    await wait(400);
+    await run(-1320, 0, 3400, 'cubic-bezier(.2,.5,.3,1)');
+    if (train.getAnimations) train.getAnimations().forEach(a => a.cancel());
+    say.textContent = 'All three checks passed, so the signal cleared. Behind the train it dropped back to stop, ready to prove the next route from scratch.';
+    lever.textContent = 'Clear it again';
+    lever.disabled = false;
+  });
+
+  $('copy').addEventListener('click', async e => {
+    const b = e.currentTarget;
+    try { await navigator.clipboard.writeText('kkcherukuri9@gmail.com'); b.textContent = 'Email copied'; }
+    catch { b.textContent = 'Copy it from above'; }
+    setTimeout(() => b.textContent = 'Copy email', 2200);
+  });
+}
+</script>
+</body>
+</html>
